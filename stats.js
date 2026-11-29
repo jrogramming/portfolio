@@ -7,7 +7,6 @@ isam:{
     usage:"ISAM research paper and presentation",
     abilities:["R","Presentation software"],
     skills:["Research","Data analysis","Presentation development"],
-    equip:"Jennifer Truong and Jordan Phan",
     description:
     "Presents an ISAM research project through a written report and companion slides. The materials pair R-based analysis with a concise visual presentation.",
     link:"assets/Phan_Truong.pdf",
@@ -25,7 +24,6 @@ capstone:{
     usage:"Statistics capstone research project",
     abilities:["Statistics","Research"],
     skills:["Statistical analysis","Research communication"],
-    equip:"Jennifer Truong",
     description:
     "An applied statistics capstone report presenting a research question, analysis, and findings. Open the PDF for the full methods and results.",
     link:"assets/STATCapstone.pdf",
@@ -37,7 +35,6 @@ catalyst:{
     usage:"Statistics research presentation",
     abilities:["Statistics","Presentation software"],
     skills:["Research communication","Presentation development"],
-    equip:"Jennifer Truong",
     description:
     "A presentation of a statistics project, organized to communicate its analysis and findings. Open the slides for the full project and supporting visuals.",
     link:"assets/Catalyst_Presentation.pdf",
@@ -49,7 +46,6 @@ waste:{
     usage:"Applied research storytelling with real data",
     abilities:["R","ggplot2","RPubs"],
     skills:["Data cleaning","Statistical analysis","Data visualization","Research communication"],
-    equip:"Jennifer Truong",
     description:
     "Uses real datasets to examine how waste distribution relates to colonial structures. Data cleaning, statistical analysis, and visual storytelling connect the findings to their social context.",
     link:"https://rpubs.com/dszCSadssad/1252371",
@@ -62,7 +58,6 @@ penguin:{
     usage:"Interactive data exploration tool",
     abilities:["R","Shiny"],
     skills:["Interactive data exploration","Data filtering","Data visualization"],
-    equip:"Jennifer Truong (integration and project enhancement)",
     description:
     "An interactive Shiny app for exploring penguin data. Switch variables and compare species to see how measurements and distributions differ.",
     link:"https://serega29rus.shinyapps.io/PengApp/",
@@ -75,7 +70,6 @@ worst:{
     usage:"Creative statistical visualization challenge",
     abilities:["R","ggplot2"],
     skills:["Visual experimentation","Design critique","Statistical communication"],
-    equip:"Jennifer Truong",
     description:
     "A deliberately ineffective plot created for a visualization contest. It highlights how design choices can obscure data and make a chart harder to interpret.",
     link:"assets/ohmylord.pdf",
@@ -88,7 +82,6 @@ revision:{
     usage:"Step-by-step plot improvement walkthrough",
     abilities:["R","ggplot2"],
     skills:["Iterative design","Critique-based refinement","Visual communication"],
-    equip:"Jennifer Truong",
     description:
     "A visual walkthrough of a plot redesign, showing how iterative changes improve clarity, readability, and communication of the data.",
     link:"assets/bestplot.html",
@@ -107,7 +100,6 @@ const title=document.getElementById("panel-title");
 const usage=document.getElementById("usage");
 const abilities=document.getElementById("abilities");
 const skills=document.getElementById("skills");
-const equip=document.getElementById("equip");
 const description=document.getElementById("description");
 
 const primaryLink=document.getElementById("primary-link");
@@ -131,7 +123,6 @@ function updatePanel(key){
 
     skills.textContent=(item.skills || []).join(" • ");
 
-    equip.textContent=item.equip;
 
     description.textContent=item.description;
 

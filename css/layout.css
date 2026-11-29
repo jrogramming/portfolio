@@ -6,7 +6,7 @@
 /* ---------- Header ---------- */
 
 header{
-    padding:48px 20px;
+    padding:28px 20px 26px;
     background:#8dd9ff;
     text-align:center;
 }
@@ -18,7 +18,7 @@ section{
 }
 
 main{
-    padding:40px 20px;
+    padding:30px 20px;
 }
 
 /* ---------- Text Blocks ---------- */
@@ -27,9 +27,9 @@ main{
 
     max-width:750px;
 
-    margin:40px auto;
+    margin:20px auto;
 
-    padding:24px 30px;
+    padding:10px 20px 12px;
 
     background:#FFE796;
 
@@ -41,12 +41,12 @@ main{
 
     text-align:center;
 
-    line-height:1.7;
+    line-height:1.5;
 }
 
 .section-blurb p{
 
-    margin-bottom:16px;
+    margin-bottom:10px;
 }
 
 /* ---------- Generic Containers ---------- */
@@ -75,17 +75,17 @@ main{
 
     header{
 
-        padding:36px 18px;
+        padding:22px 18px 22px;
     }
 
     main{
 
-        padding:24px 16px;
+        padding:20px 16px;
     }
 
     .section-blurb{
 
-        margin:30px auto;
+        margin:18px auto;
     }
 
 }
