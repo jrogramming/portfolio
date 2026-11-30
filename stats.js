@@ -156,7 +156,7 @@ function updatePanel(key){
 
             a.target="_blank";
 
-            a.className="rpubs-button small";
+            a.className="rpubs-button";
 
             a.textContent=x.label;
 

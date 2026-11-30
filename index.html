@@ -256,7 +256,8 @@ header::after { --pixel-target: #fffafb; }
 .stat-numeric { font-family: 'Press Start 2P', sans-serif; font-size: .8rem; margin-left: 12px; color: #333; }
 
 .equipment, .skills-grid { margin-top: 24px; display: flex; gap: 12px; flex-wrap: wrap; }
-.eq-item { background: #fffafb; border: 2px solid #000; padding: 6px 8px; border-radius: 6px; font-family: 'Press Start 2P', cursive; font-size: 0.6rem; color: var(--pink-dark); }
+.equipment { justify-content: center; flex-wrap: nowrap; }
+.eq-item { background: #fffafb; border: 2px solid #000; padding: 6px 8px; border-radius: 6px; font-family: 'Press Start 2P', cursive; font-size: 0.6rem; letter-spacing: -0.04em; color: var(--pink-dark); white-space: nowrap; }
 .ability { background: #fff; border: 2px solid #000; padding: 4px 8px; border-radius: 2px; font-family: 'Press Start 2P', sans-serif; font-size: 0.6rem; color: #444; }
 
 
@@ -517,6 +518,10 @@ header::after { --pixel-target: #fffafb; }
     gap: 8px;
   }
 
+  .equipment {
+    flex-wrap: wrap;
+  }
+
   .eq-item,
   .ability {
     overflow-wrap: anywhere;
@@ -693,9 +698,9 @@ header::after { --pixel-target: #fffafb; }
         </div>
 
         <div class="equipment">
-          <div class="eq-item">Weapon: R Studio</div>
+          <div class="eq-item">Weapon: Python</div>
           <div class="eq-item">Armor: Central Limit Theorem</div>
-          <div class="eq-item">Accessory: B.A. Applied Statistics</div>
+          <div class="eq-item">Acc: B.A. Applied Statistics</div>
         </div>
 
         <div class="skills-grid">
@@ -748,7 +753,6 @@ header::after { --pixel-target: #fffafb; }
     <h4>University of Virginia</h4>
     <span class="meta">📍 Charlottesville, VA</span>
     <div class="meta" style="margin-left: 20px;">🎓 B.A. Applied Statistics (Data Science & Analytics), minor in Computer Science</div>
-    <div class="meta" style="margin-left: 20px;">🎓 M.S. Statistics</div>
   </div>
 </div>
 
