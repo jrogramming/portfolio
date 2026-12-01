@@ -167,6 +167,28 @@ header::after { --pixel-target: #fffafb; }
   margin: 0 auto 28px;
   line-height: 1.8;
 }
+.analytics-embed {
+  width: min(100%, 600px);
+  height: 467px;
+  margin: 0 auto;
+  border: 4px solid #000;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 6px 6px 0 rgb(73, 73, 73);
+  overflow: hidden;
+}
+.analytics-embed iframe {
+  display: block;
+  width: 188.7%;
+  height: 881px;
+  border: 0;
+  transform: scale(.53);
+  transform-origin: top left;
+}
+.analytics-section {
+  padding: 18px 20px 24px;
+  background: #fffafb;
+}
 
 /* JRPG-style profile sheet */
 
@@ -538,6 +560,14 @@ header::after { --pixel-target: #fffafb; }
     font-size: 0.62rem;
     overflow-wrap: anywhere;
   }
+
+  .analytics-embed iframe {
+    height: calc((100vw - 40px) * 1.468);
+  }
+
+  .analytics-embed {
+    height: calc((100vw - 40px) * .778);
+  }
 }
 
 
@@ -634,7 +664,7 @@ header::after { --pixel-target: #fffafb; }
 }
 
 #projects > .skill-tip {
-  margin-bottom: 40px !important;
+  margin-bottom: 48px !important;
 }
 
 
@@ -737,8 +767,19 @@ header::after { --pixel-target: #fffafb; }
 
 
     </p>
-    
+
       </section>
+
+  <section class="analytics-section" aria-label="Site analytics dashboard">
+    <div class="analytics-embed">
+      <iframe
+        src="https://datastudio.google.com/embed/reporting/69bd574b-3964-4a1d-af86-9197dd4da7d6/page/TlJ0C"
+        title="Site Analytics Dashboard"
+        loading="lazy"
+        allowfullscreen>
+      </iframe>
+    </div>
+  </section>
 
 
 <section id="achievements" class="achievements">
